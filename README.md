@@ -17,14 +17,9 @@ You're free to change up the other files and submit a PR for changes I should im
 
 - `src/` - The root of the app. Most of the code is here.
 - `src/routes/` - Pages and API routes. `__root.tsx` handles the layout and site metadata.
-- `src/routeTree.gen.ts` - Generated route tree. Let TanStack handle this one.
 - `src/components/` - React components used throughout the project.
 - `src/lib/` - Post loading, server functions, helpers, and tests.
 - `src/db/` - Database connection and schema for push notifications.
-- `src/styles.css` - Styles for the blog.
 - `content/posts/` - Markdown posts with YAML frontmatter. The rambling lives here.
 - `public/` - Images and the push notification service worker.
 - `drizzle/` - Database migrations.
-- `.github/workflows/` - Tests and new-post notifications.
-- `vite.config.ts` - Build configuration and bundled post/image assets.
-- `vitest.config.ts` - Unit test configuration.
