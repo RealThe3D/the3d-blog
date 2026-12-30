@@ -75,7 +75,7 @@ This is the part I'm less excited about. The reveal was amazing, but the details
 - **Release date** - Musk says production starts in 2028, which is two years away from this post's creation
 - **Price** - Not announced (but reservations are 50k for base model, 250k for thruster, unknown for rocket model, which is invite-only)
 - **Range** - Not announced (but 2017's demo said 620 miles)
-- **Street legality** - No word yet on how the thruster version would be allowed on public roads. I HOPE it's only for the track because if it's allowed on public roads
+- **Street legality** - No word yet on how the thruster version would be allowed on public roads. I HOPE it's only for the track because if it's allowed on public roads... that could be catastrophic.
 
 
 # Overall
